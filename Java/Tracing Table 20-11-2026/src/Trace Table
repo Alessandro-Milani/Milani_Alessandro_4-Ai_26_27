@@ -1,0 +1,33 @@
+Trace Table
+tabella che ci permette di osservare come cambiano passo dopo passo i valori in un programma o algoritmo
+Utilizzato per tenere traccia dei valori magari in codici teorici e non compilati
+
+l   i   y   x
+7   0   0   1
+7   0   1   1
+7   1   2   2
+7   2   3   6
+7   3   4   24
+7   4   5   120
+7   5   6   720
+7   6   7   5040
+
+-------------------------
+
+
+i   x       y
+3   ciao    -
+3   ciao    o
+2   ciao    oa
+1   ciao    oai
+0   ciao    oaic
+
+
+
+--------------------------
+
+
+x           y
+1234569     9
+1123456     9
+123456      96

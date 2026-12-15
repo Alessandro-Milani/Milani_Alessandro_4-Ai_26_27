@@ -1,0 +1,20 @@
+Code / Equeue --> FIFO
+
+metodi teorici
+
+- enqueue --> mette un elemento in coda
+
+- dequeue --> teglie e restituisce primo elemento
+
+- peek --> da il primo elemento
+
+- size --> elementi in coda
+
+
+In JAVA:
+
+    import java.util.Queue;
+    import java.util.LinkedList;
+
+    Queue<integer> nome_coda = new linkedlist<>();
+
